@@ -1,5 +1,5 @@
 
-function User({name, age , isStudent, skills}) {
+function User({name, age , isStudent, skills}) {//destructuring props   
     return (
        <div>
          <h1 >hello {name}</h1>
