@@ -9,6 +9,7 @@ My React revision: small practice projects from my React course, one folder per 
 | `Brand_Website/brand-website` | Vite + React scaffold: the default starter page with a hero image and a counter button. |
 | `LoanApplicationForm` | Loan form with name, email and loan amount; submitting opens a modal showing the entered values, plus a reset button. |
 | `formstate` | One registration form whose state object covers text inputs, a terms checkbox, gender radios, a framework select and a message textarea, all updated by a single change handler. |
+| `props` | Fresh Vite scaffold for the props lesson; no components written yet. |
 | `react-practice/react-practice` | Starter page with a `Header` component and inline styles. |
 | `react1` | First components exercise: `Header`, `Posts`, `Tags` with a `TagButton`, and a `Post` that renders its children. |
 | `react2` | `Post` extended to take `title`, `author` (defaults to "Anonymous"), `description` and children; tags rendered from a `Tag` component. |
