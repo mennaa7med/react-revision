@@ -6,7 +6,7 @@ function App() {
 
   return (
     <div>
-      <User name="menna" />
+      <User name="menna"  age={25}/>
     </div>
   )
 }
