@@ -1,12 +1,12 @@
 
-function User(props){
+function User({name, age , isStudent, skills}) {
     return (
        <div>
-         <h1 >hello {props.name}</h1>
-        <h1 >your age is {props.age}</h1>
-        <h1 >are you a student? {props.isStudent ? "Yes" : "No"}</h1>
+         <h1 >hello {name}</h1>
+        <h1 >your age is {age}</h1>
+        <h1 >are you a student? {isStudent ? "Yes" : "No"}</h1>
         <ul>
-            {props.skills.map((skill, index)=>(<li key={index} >{skill}</li>))}
+            {skills.map((skill, index)=>(<li key={index} >{skill}</li>))}
         </ul>
        </div>
     )
