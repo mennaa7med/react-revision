@@ -7,6 +7,7 @@ function App() {
   return (
     <div>
       <User name="menna"  age={25} isStudent={true}/>
+      <User skills= {["html", "css", "js"]}/>
     </div>
   )
 }
