@@ -1,0 +1,33 @@
+.main-content{
+    display: flex;
+    gap: 20px;
+}
+.posts {
+  flex: 2;
+}
+
+.tags {
+  flex: 1;
+
+}
+.post-card {
+  border: 1px solid black;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+.tag-button {
+  padding: 5px 10px;
+  margin: 5px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+
+.tags-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
