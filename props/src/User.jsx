@@ -4,6 +4,7 @@ function User(props){
        <div>
          <h1 >hello {props.name}</h1>
         <h1 >your age is {props.age}</h1>
+        <h1 >are you a student? {props.isStudent ? "Yes" : "No"}</h1>
 
        </div>
     )
